@@ -2,20 +2,26 @@
 
 Engineering reliable systems from controlled chaos.
 
-## What I work with
+---
+
+## ⚙️ Stack
 Kubernetes · GitLab CI/CD · Terraform · Cloud Infrastructure  
 Helm · Bash · Python · Secure Deployments
 
-## Approach
-Automation-first.  
-Design before scale.  
+---
+
+## 🧠 Approach
+Automation-first  
+Design before scale  
 Build clean. Operate calm.
 
-## Focus
+---
+
+## 🔐 Focus
 - Reproducible environments  
 - Secure pipelines  
 - Observable systems  
-- Homelab experimentation
+- Homelab experimentation  
 
 ---
 
